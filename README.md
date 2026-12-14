@@ -2,7 +2,7 @@
 
 # OM Research Workflow
 
-`om-research-workflow` is a reusable Codex skill for academic research in operations management, operations research, management science, and supply chain management. It helps connect a research question and its operational setting to the literature, empirical or modeling evidence, and managerial implications.
+`om-research-workflow` is a reusable Codex skill for academic research in operations management, operations research and management science. It helps connect a research question and its operational setting to the literature, empirical or modeling evidence, and managerial implications.
 
 ## What it covers
 

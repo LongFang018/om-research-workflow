@@ -30,7 +30,7 @@ cp -R SKILL.md agents assets evals references "$om_skill_dir/"
 | --- | --- |
 | 初始化项目 | 用 `$om-research-workflow` 根据仓库里已有的记录初始化这个研究项目。 |
 | 审查研究 | 用 `$om-research-workflow` 检查支撑主要结论的证据。只读审查。 |
-| 执行模块 | 用 `$om-research-workflow` 为 RQ1 做文献综述，综合支持和质疑所提机制的证据。 |
-| 准备会议 | 用 `$om-research-workflow` 为下一次导师会议准备开场两页幻灯片。 |
+| 执行模块 | 用 `$om-research-workflow` 为 RQ 做文献综述，综合支持和质疑所提机制的证据。 |
+| 准备会议 | 用 `$om-research-workflow` 为下一次导师会议准备开场两页幻灯片 - 1.上次align了什么 2.这次解决什么问题 |
 
 技能会在开展实质性工作前查阅适用的项目说明和研究记录，记录证据和不确定性。修改已商定的研究问题、目标估计量、主要分析样本、模型设定、实验方案或关键模型假设前，需要研究者明确批准。[技能说明](SKILL.md) · [评估用例](evals/cases.md)

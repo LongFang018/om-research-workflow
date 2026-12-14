@@ -30,7 +30,7 @@ Open a chat in your research repository and address Codex with one of these prom
 | --- | --- |
 | Initialize a project | Use `$om-research-workflow` to set up this project from the records already in the repository. |
 | Audit research | Use `$om-research-workflow` to audit the evidence for our main claim. Keep the audit read-only. |
-| Run a module | Use `$om-research-workflow` to review the literature for RQ1 and synthesize evidence that supports or challenges the proposed mechanism. |
-| Prepare a meeting | Use `$om-research-workflow` to prepare the two opening slides for my next advisor meeting. |
+| Run a module | Use `$om-research-workflow` to review the literature for RQ and synthesize evidence that supports or challenges the proposed mechanism. |
+| Prepare a meeting | Use `$om-research-workflow` to prepare the two opening slides for my next advisor meeting - 1. What topics did we align on during last discussion? 2. What are the questions addressed in today's meeting. |
 
 The skill checks applicable project instructions and research records before starting substantive work. It documents evidence and uncertainty and requires researcher approval for changes to agreed questions, estimands, primary samples, specifications, protocols, or consequential model assumptions. [Skill instructions](SKILL.md) · [Evaluation cases](evals/cases.md)

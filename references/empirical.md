@@ -1,0 +1,10 @@
+# Empirical research using secondary or observational data
+
+Use the [identification table](../assets/design-results.md#identification-table) and the [data workflow](data.md) where relevant.
+
+1. Define each descriptive or causal target quantity, population, analysis unit, treatment or exposure, outcome, timing, and counterfactual. Name the estimand where applicable (e.g., ATE, ATT, LATE, CATE). Identify the source and support of variation. Map temporal ordering and use a causal diagram when it clarifies assumptions.
+2. Assess confounding, selection, simultaneity or reverse causality, interference, measurement error, and post-treatment controls as applicable. Compare feasible alternative designs. Match methods to assumptions and observed variation. Fixed effects require usable within-unit variation and do not remove time-varying confounding. For difference-in-differences examine assignment timing, comparison groups, parallel-trends plausibility and anticipation. For IV examine relevance and justify exclusion, independence and other applicable assumptions. For regression discontinuity examine support, manipulation, and continuity near the threshold.
+3. Check design-specific diagnostics and appropriate inference (including dependence, assignment level, or clustering as relevant). For each diagnostic record the hypothesis or threat addressed, data used, result, and remaining uncertainty. Diagnostics can support assumptions without proving them. Reconcile counts and samples and explain differences across specifications.
+4. Report estimand, magnitude, uncertainty, and scope. When credible identification is missing, label findings descriptive or associational and propose concrete improvements to measurement, data, or design. Put exploratory variants in separately labeled outputs when authorized.
+
+Acceptance requires traceable sample construction and evidence, defensible measurement, appropriate inference, and a conclusion consistent with the design. Use the [shared gates](quality-gates.md) to record failures and bound claims.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "OM Research Workflow"
+  short_description: "Design, audit, and advance OM research"
+  default_prompt: "Use $om-research-workflow to audit this research project and prioritize the evidence gaps."
